@@ -1,5 +1,6 @@
 # 💫 About Me:
-AGENTIC AI AND AUTOMATION<br>
+I’m Prajwal ND Daivagna, an Agentic AI Developer focused on workflow automation.
+I’m interested in how LLM-powered agents can break down tasks, use tools and APIs, and automate repetitive work.<br>
 
 
 ## 🌐 Socials:
